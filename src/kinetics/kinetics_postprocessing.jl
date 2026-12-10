@@ -59,7 +59,7 @@ end
 
 Largest absolute discrepancy, in mol, between the kinetic-species moles carried
 by the integrator and those implied by the extents `ξ`, that is
-``\\max_{i,t} |n_k(t) - n_k(0) - (ν_k^{\\mathsf T} ξ(t))_i|``.
+``\\max_{i,t} |n_k(t) - n_k(0) - (ν_k^\\mathsf{T} ξ(t))_i|``.
 
 The two are redundant by construction — `nₖ` integrates `νₖᵀ r` while `ξ`
 integrates `r` — so this measures how far the integrator has let them drift, and
@@ -91,7 +91,7 @@ Reconstruct the full [`ChemicalState`](@ref) of the system at time `t` from a
 kinetics solution.
 
 Every species — kinetic and non-kinetic alike — is obtained from the same
-stoichiometric replay ``n = n_0 + ν^{\\mathsf T} ξ(t)``, so the returned state
+stoichiometric replay ``n = n_0 + ν^\\mathsf{T} ξ(t)``, so the returned state
 satisfies element conservation exactly. Temperature is taken from the solution
 when a [`SemiAdiabaticCalorimeter`](@ref) is in use, and from the problem
 otherwise.

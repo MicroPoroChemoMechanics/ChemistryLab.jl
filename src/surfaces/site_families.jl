@@ -170,7 +170,7 @@ The electrical work of charging the surface is
 G_{\\mathrm{el}}(n) = \\frac{F^2}{2\\,C\\,\\mathcal{A}} \\left(\\sum_k z_k n_k\\right)^2
 ```
 
-a quadratic form in `n` with Hessian `\\frac{F^2}{C\\mathcal{A}} z z^{\\mathsf T}`,
+a quadratic form in `n` with Hessian `\\frac{F^2}{C\\mathcal{A}} z z^\\mathsf{T}`,
 positive semi-definite for any positive capacitance. So this term is **convex**,
 the site mixing it decorates is convex, and the equilibrium certificate covers
 the sum unchanged. That is a proof, not an expectation, and it is the reason
